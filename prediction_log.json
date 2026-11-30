@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-08-14",
-    "first_logged": "00:17",
-    "score": 84,
-    "temp": 27,
-    "headline": null,
-    "confidence": null,
-    "actual_kospi_close_pct": NaN,
-    "predicted_direction": "UP",
-    "actual_direction": "NEUTRAL",
-    "is_correct": false,
-    "verified_at": "2026-08-15T00:05:19.891786+09:00"
-  },
-  {
     "date": "2026-08-15",
     "first_logged": "00:58",
     "score": 32,
@@ -813,6 +800,15 @@
     "first_logged": "01:57",
     "score": 89,
     "temp": 32,
+    "headline": null,
+    "confidence": null,
+    "actual_kospi_close_pct": null
+  },
+  {
+    "date": "2026-11-30",
+    "first_logged": "13:00",
+    "score": 89,
+    "temp": 89,
     "headline": null,
     "confidence": null,
     "actual_kospi_close_pct": null
