@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-08-22",
-    "first_logged": "00:25",
-    "score": 69,
-    "temp": 32,
-    "headline": null,
-    "confidence": null,
-    "actual_kospi_close_pct": null
-  },
-  {
     "date": "2026-08-24",
     "first_logged": "08:24",
     "score": 73,
@@ -809,6 +800,15 @@
     "first_logged": "13:05",
     "score": 14,
     "temp": 34,
+    "headline": null,
+    "confidence": null,
+    "actual_kospi_close_pct": null
+  },
+  {
+    "date": "2026-12-08",
+    "first_logged": "04:04",
+    "score": 3,
+    "temp": 14,
     "headline": null,
     "confidence": null,
     "actual_kospi_close_pct": null
