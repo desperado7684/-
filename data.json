@@ -1,17 +1,17 @@
 {
   "version": "V8.STOCK_PREDICT",
-  "kst": "2026-12-24 12:03:00",
-  "ts": 1798081380,
-  "market_temp": 70,
+  "kst": "2026-12-24 13:47:29",
+  "ts": 1798087649,
+  "market_temp": 61,
   "prediction": {
     "score": 86,
-    "report": "💡 [알고리즘 분석 결과]\n내일 코스피 시초가는 강한 상승 출발이 예상됩니다. '필라델피아 반도체 ETF'의 우호적 흐름이 한국 증시에 강력한 매수 에너지를 공급하고 있습니다.\n\n🌡️ [시장 온도: 70°C의 의미]\n현재 온도가 70도로 뜨거운 이유는 글로벌 자산의 대다수가 빨간불(상승)을 기록하며 '리스크 온' 매수세가 유입되고 있기 때문입니다.",
+    "report": "💡 [알고리즘 분석 결과]\n내일 코스피 시초가는 강한 상승 출발이 예상됩니다. '필라델피아 반도체 ETF'의 우호적 흐름이 한국 증시에 강력한 매수 에너지를 공급하고 있습니다.\n\n🌡️ [시장 온도: 61°C의 의미]\n현재 온도가 61도로 따뜻한 이유는 위험자산 대다수가 강세 흐름을 보이며 투자 심리가 회복되고 있기 때문입니다.",
     "headline": null,
     "key_drivers": [],
     "key_risks": [],
     "confidence": "MEDIUM",
     "ai_enhanced": false,
-    "rule_report": "💡 [알고리즘 분석 결과]\n내일 코스피 시초가는 강한 상승 출발이 예상됩니다. '필라델피아 반도체 ETF'의 우호적 흐름이 한국 증시에 강력한 매수 에너지를 공급하고 있습니다.\n\n🌡️ [시장 온도: 70°C의 의미]\n현재 온도가 70도로 뜨거운 이유는 글로벌 자산의 대다수가 빨간불(상승)을 기록하며 '리스크 온' 매수세가 유입되고 있기 때문입니다.",
+    "rule_report": "💡 [알고리즘 분석 결과]\n내일 코스피 시초가는 강한 상승 출발이 예상됩니다. '필라델피아 반도체 ETF'의 우호적 흐름이 한국 증시에 강력한 매수 에너지를 공급하고 있습니다.\n\n🌡️ [시장 온도: 61°C의 의미]\n현재 온도가 61도로 따뜻한 이유는 위험자산 대다수가 강세 흐름을 보이며 투자 심리가 회복되고 있기 때문입니다.",
     "disclaimer": "본 분석은 통계 기반 [가상의 모델링 자료]이며 투자 결과에 법적 책임을 지지 않습니다."
   },
   "stock_predictions": {
@@ -19,10 +19,10 @@
       {
         "symbol": "402340.KS",
         "name": "SK스퀘어",
-        "current_price": 707000.0,
-        "today_change": 1.87,
-        "expected_change_pct": 3.91,
-        "expected_price": 734628.64,
+        "current_price": 708000.0,
+        "today_change": 2.02,
+        "expected_change_pct": 3.9,
+        "expected_price": 735635.86,
         "confidence": "HIGH",
         "beta": 1.633,
         "sector": "semiconductor"
@@ -30,10 +30,10 @@
       {
         "symbol": "000660.KS",
         "name": "SK하이닉스",
-        "current_price": 1176000.0,
-        "today_change": -0.08,
-        "expected_change_pct": 3.77,
-        "expected_price": 1220295.57,
+        "current_price": 1177000.0,
+        "today_change": 0.0,
+        "expected_change_pct": 3.76,
+        "expected_price": 1221280.27,
         "confidence": "HIGH",
         "beta": 1.567,
         "sector": "semiconductor"
@@ -41,10 +41,10 @@
       {
         "symbol": "009150.KS",
         "name": "삼성전기",
-        "current_price": 934000.0,
-        "today_change": 0.54,
+        "current_price": 935000.0,
+        "today_change": 0.65,
         "expected_change_pct": 3.47,
-        "expected_price": 966442.02,
+        "expected_price": 967434.68,
         "confidence": "HIGH",
         "beta": 1.43,
         "sector": "semiconductor"
@@ -54,21 +54,21 @@
         "name": "삼성전자",
         "current_price": 183300.0,
         "today_change": 1.38,
-        "expected_change_pct": 3.12,
-        "expected_price": 189015.68,
+        "expected_change_pct": 3.11,
+        "expected_price": 189007.43,
         "confidence": "HIGH",
         "beta": 1.264,
         "sector": "semiconductor"
       },
       {
-        "symbol": "247540.KQ",
-        "name": "에코프로비엠",
-        "current_price": 95800.0,
-        "today_change": 0.31,
-        "expected_change_pct": 2.83,
-        "expected_price": 98514.21,
+        "symbol": "006400.KS",
+        "name": "삼성SDI",
+        "current_price": 428250.0,
+        "today_change": -0.75,
+        "expected_change_pct": 2.88,
+        "expected_price": 440604.87,
         "confidence": "HIGH",
-        "beta": 1.08,
+        "beta": 0.947,
         "sector": "battery"
       }
     ],
@@ -76,21 +76,21 @@
       {
         "symbol": "012450.KS",
         "name": "한화에어로스페이스",
-        "current_price": 745000.0,
-        "today_change": 0.4,
-        "expected_change_pct": -0.22,
-        "expected_price": 743349.82,
+        "current_price": 735000.0,
+        "today_change": -0.94,
+        "expected_change_pct": -0.24,
+        "expected_price": 733263.64,
         "confidence": "MEDIUM",
-        "beta": 0.59,
+        "beta": 0.589,
         "sector": "defense_nuclear"
       },
       {
         "symbol": "034020.KS",
         "name": "두산에너빌리티",
-        "current_price": 55000.0,
-        "today_change": -1.61,
-        "expected_change_pct": 0.54,
-        "expected_price": 55298.22,
+        "current_price": 54900.0,
+        "today_change": -1.79,
+        "expected_change_pct": 0.53,
+        "expected_price": 55190.76,
         "confidence": "HIGH",
         "beta": 1.076,
         "sector": "defense_nuclear"
@@ -98,10 +98,10 @@
       {
         "symbol": "086790.KS",
         "name": "하나금융지주",
-        "current_price": 114150.0,
-        "today_change": 1.2,
+        "current_price": 114300.0,
+        "today_change": 1.33,
         "expected_change_pct": 0.57,
-        "expected_price": 114803.65,
+        "expected_price": 114954.5,
         "confidence": "HIGH",
         "beta": 0.193,
         "sector": "finance"
@@ -109,10 +109,10 @@
       {
         "symbol": "055550.KS",
         "name": "신한지주",
-        "current_price": 86300.0,
-        "today_change": 0.7,
+        "current_price": 86400.0,
+        "today_change": 0.82,
         "expected_change_pct": 0.58,
-        "expected_price": 86799.71,
+        "expected_price": 86900.29,
         "confidence": "HIGH",
         "beta": 0.196,
         "sector": "finance"
@@ -122,8 +122,8 @@
         "name": "HD한국조선해양",
         "current_price": 272500.0,
         "today_change": -0.37,
-        "expected_change_pct": 0.71,
-        "expected_price": 274423.25,
+        "expected_change_pct": 0.66,
+        "expected_price": 274298.99,
         "confidence": "MEDIUM",
         "beta": 0.462,
         "sector": "shipbuilding"
@@ -133,10 +133,10 @@
       {
         "symbol": "402340.KS",
         "name": "SK스퀘어",
-        "current_price": 707000.0,
-        "today_change": 1.87,
-        "expected_change_pct": 3.91,
-        "expected_price": 734628.64,
+        "current_price": 708000.0,
+        "today_change": 2.02,
+        "expected_change_pct": 3.9,
+        "expected_price": 735635.86,
         "confidence": "HIGH",
         "beta": 1.633,
         "sector": "semiconductor"
@@ -144,10 +144,10 @@
       {
         "symbol": "000660.KS",
         "name": "SK하이닉스",
-        "current_price": 1176000.0,
-        "today_change": -0.08,
-        "expected_change_pct": 3.77,
-        "expected_price": 1220295.57,
+        "current_price": 1177000.0,
+        "today_change": 0.0,
+        "expected_change_pct": 3.76,
+        "expected_price": 1221280.27,
         "confidence": "HIGH",
         "beta": 1.567,
         "sector": "semiconductor"
@@ -155,10 +155,10 @@
       {
         "symbol": "009150.KS",
         "name": "삼성전기",
-        "current_price": 934000.0,
-        "today_change": 0.54,
+        "current_price": 935000.0,
+        "today_change": 0.65,
         "expected_change_pct": 3.47,
-        "expected_price": 966442.02,
+        "expected_price": 967434.68,
         "confidence": "HIGH",
         "beta": 1.43,
         "sector": "semiconductor"
@@ -168,19 +168,30 @@
         "name": "삼성전자",
         "current_price": 183300.0,
         "today_change": 1.38,
-        "expected_change_pct": 3.12,
-        "expected_price": 189015.68,
+        "expected_change_pct": 3.11,
+        "expected_price": 189007.43,
         "confidence": "HIGH",
         "beta": 1.264,
         "sector": "semiconductor"
       },
       {
+        "symbol": "006400.KS",
+        "name": "삼성SDI",
+        "current_price": 428250.0,
+        "today_change": -0.75,
+        "expected_change_pct": 2.88,
+        "expected_price": 440604.87,
+        "confidence": "HIGH",
+        "beta": 0.947,
+        "sector": "battery"
+      },
+      {
         "symbol": "247540.KQ",
         "name": "에코프로비엠",
-        "current_price": 95800.0,
-        "today_change": 0.31,
-        "expected_change_pct": 2.83,
-        "expected_price": 98514.21,
+        "current_price": 95700.0,
+        "today_change": 0.21,
+        "expected_change_pct": 2.87,
+        "expected_price": 98442.38,
         "confidence": "HIGH",
         "beta": 1.08,
         "sector": "battery"
@@ -191,7 +202,7 @@
         "current_price": 52300.0,
         "today_change": -0.95,
         "expected_change_pct": 2.82,
-        "expected_price": 53776.37,
+        "expected_price": 53774.02,
         "confidence": "HIGH",
         "beta": 1.126,
         "sector": "semiconductor"
@@ -199,10 +210,10 @@
       {
         "symbol": "086520.KQ",
         "name": "에코프로",
-        "current_price": 69300.0,
-        "today_change": -1.28,
-        "expected_change_pct": 2.67,
-        "expected_price": 71153.66,
+        "current_price": 68900.0,
+        "today_change": -1.85,
+        "expected_change_pct": 2.71,
+        "expected_price": 70765.29,
         "confidence": "HIGH",
         "beta": 1.006,
         "sector": "battery"
@@ -210,32 +221,21 @@
       {
         "symbol": "028260.KS",
         "name": "삼성물산",
-        "current_price": 321500.0,
-        "today_change": 0.94,
+        "current_price": 318500.0,
+        "today_change": 0.0,
         "expected_change_pct": 2.57,
-        "expected_price": 329769.56,
+        "expected_price": 326685.58,
         "confidence": "HIGH",
-        "beta": 1.087,
+        "beta": 1.086,
         "sector": "general"
-      },
-      {
-        "symbol": "006400.KS",
-        "name": "삼성SDI",
-        "current_price": 430500.0,
-        "today_change": -0.23,
-        "expected_change_pct": 2.55,
-        "expected_price": 441480.85,
-        "confidence": "HIGH",
-        "beta": 0.948,
-        "sector": "battery"
       },
       {
         "symbol": "196170.KQ",
         "name": "알테오젠",
-        "current_price": 178400.0,
-        "today_change": -1.05,
+        "current_price": 177800.0,
+        "today_change": -1.39,
         "expected_change_pct": 2.06,
-        "expected_price": 182070.29,
+        "expected_price": 181457.95,
         "confidence": "MEDIUM",
         "beta": 0.486,
         "sector": "bio"
@@ -243,12 +243,12 @@
       {
         "symbol": "373220.KS",
         "name": "LG에너지솔루션",
-        "current_price": 342500.0,
-        "today_change": -2.0,
-        "expected_change_pct": 1.49,
-        "expected_price": 347600.78,
+        "current_price": 341000.0,
+        "today_change": -2.43,
+        "expected_change_pct": 1.52,
+        "expected_price": 346181.63,
         "confidence": "HIGH",
-        "beta": 0.452,
+        "beta": 0.451,
         "sector": "battery"
       },
       {
@@ -265,12 +265,12 @@
       {
         "symbol": "005380.KS",
         "name": "현대차",
-        "current_price": 329500.0,
-        "today_change": 4.11,
-        "expected_change_pct": 1.24,
-        "expected_price": 333595.37,
+        "current_price": 327000.0,
+        "today_change": 3.32,
+        "expected_change_pct": 1.25,
+        "expected_price": 331091.23,
         "confidence": "HIGH",
-        "beta": 0.674,
+        "beta": 0.673,
         "sector": "auto"
       },
       {
@@ -287,10 +287,10 @@
       {
         "symbol": "035420.KS",
         "name": "NAVER",
-        "current_price": 159400.0,
-        "today_change": 1.66,
+        "current_price": 158900.0,
+        "today_change": 1.34,
         "expected_change_pct": 0.99,
-        "expected_price": 160985.33,
+        "expected_price": 160479.4,
         "confidence": "MEDIUM",
         "beta": 0.354,
         "sector": "platform"
@@ -298,10 +298,10 @@
       {
         "symbol": "207940.KS",
         "name": "삼성바이오로직스",
-        "current_price": 1428000.0,
-        "today_change": -0.83,
+        "current_price": 1432000.0,
+        "today_change": -0.56,
         "expected_change_pct": 0.94,
-        "expected_price": 1441365.79,
+        "expected_price": 1445403.23,
         "confidence": "MEDIUM",
         "beta": -0.038,
         "sector": "bio"
@@ -309,12 +309,12 @@
       {
         "symbol": "000270.KS",
         "name": "기아",
-        "current_price": 113400.0,
-        "today_change": 3.18,
-        "expected_change_pct": 0.79,
-        "expected_price": 114291.19,
+        "current_price": 112700.0,
+        "today_change": 2.55,
+        "expected_change_pct": 0.87,
+        "expected_price": 113685.05,
         "confidence": "HIGH",
-        "beta": 0.339,
+        "beta": 0.338,
         "sector": "auto"
       },
       {
@@ -322,41 +322,41 @@
         "name": "카카오",
         "current_price": 31150.0,
         "today_change": 1.47,
-        "expected_change_pct": 0.77,
-        "expected_price": 31388.48,
+        "expected_change_pct": 0.76,
+        "expected_price": 31388.29,
         "confidence": "MEDIUM",
         "beta": 0.247,
         "sector": "platform"
       },
       {
+        "symbol": "105560.KS",
+        "name": "KB금융",
+        "current_price": 144300.0,
+        "today_change": 1.12,
+        "expected_change_pct": 0.72,
+        "expected_price": 145333.19,
+        "confidence": "HIGH",
+        "beta": 0.26,
+        "sector": "finance"
+      },
+      {
         "symbol": "329180.KS",
         "name": "HD현대중공업",
-        "current_price": 280000.0,
-        "today_change": -0.88,
-        "expected_change_pct": 0.72,
-        "expected_price": 282023.64,
+        "current_price": 279000.0,
+        "today_change": -1.24,
+        "expected_change_pct": 0.68,
+        "expected_price": 280889.19,
         "confidence": "MEDIUM",
         "beta": 0.534,
         "sector": "shipbuilding"
-      },
-      {
-        "symbol": "105560.KS",
-        "name": "KB금융",
-        "current_price": 143700.0,
-        "today_change": 0.7,
-        "expected_change_pct": 0.71,
-        "expected_price": 144725.82,
-        "confidence": "HIGH",
-        "beta": 0.259,
-        "sector": "finance"
       },
       {
         "symbol": "009540.KS",
         "name": "HD한국조선해양",
         "current_price": 272500.0,
         "today_change": -0.37,
-        "expected_change_pct": 0.71,
-        "expected_price": 274423.25,
+        "expected_change_pct": 0.66,
+        "expected_price": 274298.99,
         "confidence": "MEDIUM",
         "beta": 0.462,
         "sector": "shipbuilding"
@@ -364,10 +364,10 @@
       {
         "symbol": "055550.KS",
         "name": "신한지주",
-        "current_price": 86300.0,
-        "today_change": 0.7,
+        "current_price": 86400.0,
+        "today_change": 0.82,
         "expected_change_pct": 0.58,
-        "expected_price": 86799.71,
+        "expected_price": 86900.29,
         "confidence": "HIGH",
         "beta": 0.196,
         "sector": "finance"
@@ -375,10 +375,10 @@
       {
         "symbol": "086790.KS",
         "name": "하나금융지주",
-        "current_price": 114150.0,
-        "today_change": 1.2,
+        "current_price": 114300.0,
+        "today_change": 1.33,
         "expected_change_pct": 0.57,
-        "expected_price": 114803.65,
+        "expected_price": 114954.5,
         "confidence": "HIGH",
         "beta": 0.193,
         "sector": "finance"
@@ -386,10 +386,10 @@
       {
         "symbol": "034020.KS",
         "name": "두산에너빌리티",
-        "current_price": 55000.0,
-        "today_change": -1.61,
-        "expected_change_pct": 0.54,
-        "expected_price": 55298.22,
+        "current_price": 54900.0,
+        "today_change": -1.79,
+        "expected_change_pct": 0.53,
+        "expected_price": 55190.76,
         "confidence": "HIGH",
         "beta": 1.076,
         "sector": "defense_nuclear"
@@ -397,18 +397,18 @@
       {
         "symbol": "012450.KS",
         "name": "한화에어로스페이스",
-        "current_price": 745000.0,
-        "today_change": 0.4,
-        "expected_change_pct": -0.22,
-        "expected_price": 743349.82,
+        "current_price": 735000.0,
+        "today_change": -0.94,
+        "expected_change_pct": -0.24,
+        "expected_price": 733263.64,
         "confidence": "MEDIUM",
-        "beta": 0.59,
+        "beta": 0.589,
         "sector": "defense_nuclear"
       }
     ]
   },
   "oracle_meta": {
-    "bull_energy": 1.444,
+    "bull_energy": 1.435,
     "bear_energy": 0.229,
     "best_factor": {
       "name": "필라델피아 반도체 ETF",
@@ -419,7 +419,7 @@
     },
     "worst_factor": {
       "name": "WTI 유가",
-      "change": -3.81,
+      "change": -4.17,
       "weight": 0.05,
       "is_inverse": false,
       "impact": -0.195
@@ -441,14 +441,14 @@
       },
       {
         "name": "나스닥 100 선물",
-        "change": 1.24,
+        "change": 1.23,
         "weight": 0.22,
         "is_inverse": false,
-        "impact": 0.2728
+        "impact": 0.2706
       },
       {
         "name": "WTI 유가",
-        "change": -3.81,
+        "change": -4.17,
         "weight": 0.05,
         "is_inverse": false,
         "impact": -0.195
@@ -462,10 +462,10 @@
       },
       {
         "name": "금 선물",
-        "change": 1.13,
+        "change": 1.29,
         "weight": 0.05,
         "is_inverse": false,
-        "impact": 0.0565
+        "impact": 0.0645
       },
       {
         "name": "미 국채 10년물",
@@ -476,10 +476,10 @@
       },
       {
         "name": "원/달러 환율",
-        "change": -0.14,
+        "change": -0.06,
         "weight": 0.18,
         "is_inverse": true,
-        "impact": 0.0252
+        "impact": 0.0108
       }
     ]
   },
@@ -491,7 +491,7 @@
       "^TOPX"
     ],
     "predicted_stocks": 25,
-    "history_count": 4
+    "history_count": 5
   },
   "data": [
     {
@@ -597,83 +597,19 @@
       "comment": "전일 대비 +4.36% 변동. 변동성(ATR) 5.5%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
     },
     {
-      "symbol": "402340.KS",
-      "name": "SK스퀘어",
-      "cat": "Korea",
-      "sector": "semiconductor",
-      "price": 707000.0,
-      "change": 1.87,
-      "tech": {
-        "rsi": 34.9,
-        "macd": 995.319,
-        "bb": 35.0,
-        "stoch_k": 37.2,
-        "ma_trend": "강한 역배열",
-        "atr_pct": 6.11
-      },
-      "sparkline": [
-        762000.0,
-        688000.0,
-        679000.0,
-        709000.0,
-        739000.0,
-        677000.0,
-        680000.0,
-        715000.0,
-        635000.0,
-        652000.0,
-        687000.0,
-        770000.0,
-        805000.0,
-        836000.0,
-        851000.0,
-        793000.0,
-        767000.0,
-        770000.0,
-        737000.0,
-        744000.0,
-        680000.0,
-        687000.0,
-        678000.0,
-        703000.0,
-        722000.0,
-        712000.0,
-        734000.0,
-        691000.0,
-        694000.0,
-        707000.0
-      ],
-      "ok": true,
-      "beta": 1.633,
-      "prediction": {
-        "expected_change_pct": 3.91,
-        "expected_price": 734628.64,
-        "confidence": "HIGH",
-        "method": "beta+sector+tech",
-        "components": {
-          "base_kospi_effect": 3.495,
-          "sector_adjustment": 0.413,
-          "tech_modifier": 0.0
-        },
-        "beta_used": 1.633,
-        "warning": null
-      },
-      "comment": "📌 [내일 예측] 🚀 예상 변동 +3.91% (목표가 734,629, 신뢰도 높음)\n\n전일 대비 +1.87% 변동. 변동성(ATR) 6.1%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
-    },
-    {
       "symbol": "CL=F",
       "name": "WTI 유가",
       "cat": "Macro_Predict",
       "sector": "general",
-      "price": 81.13,
-      "change": -3.81,
+      "price": 80.82,
+      "change": -4.17,
       "tech": {
-        "rsi": 42.8,
-        "macd": 0.633,
-        "bb": 43.6,
-        "stoch_k": 58.5,
+        "rsi": 42.2,
+        "macd": 0.614,
+        "bb": 41.0,
+        "stoch_k": 55.2,
         "ma_trend": "강한 역배열",
-        "atr_pct": 3.53
+        "atr_pct": 3.58
       },
       "sparkline": [
         86.53,
@@ -705,24 +641,88 @@
         81.25,
         81.94,
         84.34,
-        81.13
+        80.82
       ],
       "ok": true,
       "prediction": null,
-      "comment": "전일 대비 -3.81% 변동. 변동성(ATR) 3.5%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
+      "comment": "전일 대비 -4.17% 변동. 변동성(ATR) 3.6%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
+    },
+    {
+      "symbol": "402340.KS",
+      "name": "SK스퀘어",
+      "cat": "Korea",
+      "sector": "semiconductor",
+      "price": 708000.0,
+      "change": 2.02,
+      "tech": {
+        "rsi": 35.1,
+        "macd": 1059.136,
+        "bb": 35.5,
+        "stoch_k": 37.8,
+        "ma_trend": "강한 역배열",
+        "atr_pct": 6.1
+      },
+      "sparkline": [
+        762000.0,
+        688000.0,
+        679000.0,
+        709000.0,
+        739000.0,
+        677000.0,
+        680000.0,
+        715000.0,
+        635000.0,
+        652000.0,
+        687000.0,
+        770000.0,
+        805000.0,
+        836000.0,
+        851000.0,
+        793000.0,
+        767000.0,
+        770000.0,
+        737000.0,
+        744000.0,
+        680000.0,
+        687000.0,
+        678000.0,
+        703000.0,
+        722000.0,
+        712000.0,
+        734000.0,
+        691000.0,
+        694000.0,
+        708000.0
+      ],
+      "ok": true,
+      "beta": 1.633,
+      "prediction": {
+        "expected_change_pct": 3.9,
+        "expected_price": 735635.86,
+        "confidence": "HIGH",
+        "method": "beta+sector+tech",
+        "components": {
+          "base_kospi_effect": 3.495,
+          "sector_adjustment": 0.409,
+          "tech_modifier": 0.0
+        },
+        "beta_used": 1.633,
+        "warning": null
+      },
+      "comment": "📌 [내일 예측] 🚀 예상 변동 +3.90% (목표가 735,636, 신뢰도 높음)\n\n전일 대비 +2.02% 변동. 변동성(ATR) 6.1%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
     },
     {
       "symbol": "000660.KS",
       "name": "SK하이닉스",
       "cat": "Korea",
       "sector": "semiconductor",
-      "price": 1176000.0,
-      "change": -0.08,
+      "price": 1177000.0,
+      "change": 0.0,
       "tech": {
-        "rsi": 41.7,
-        "macd": 675.194,
-        "bb": 29.4,
-        "stoch_k": 35.5,
+        "rsi": 41.8,
+        "macd": 739.012,
+        "bb": 29.8,
+        "stoch_k": 36.0,
         "ma_trend": "강한 역배열",
         "atr_pct": 5.97
       },
@@ -756,39 +756,39 @@
         1247000.0,
         1182000.0,
         1177000.0,
-        1176000.0
+        1177000.0
       ],
       "ok": true,
       "beta": 1.567,
       "prediction": {
-        "expected_change_pct": 3.77,
-        "expected_price": 1220295.57,
+        "expected_change_pct": 3.76,
+        "expected_price": 1221280.27,
         "confidence": "HIGH",
         "method": "beta+sector+tech",
         "components": {
           "base_kospi_effect": 3.353,
-          "sector_adjustment": 0.413,
+          "sector_adjustment": 0.409,
           "tech_modifier": 0.0
         },
         "beta_used": 1.567,
         "warning": null
       },
-      "comment": "📌 [내일 예측] 🚀 예상 변동 +3.77% (목표가 1,220,296, 신뢰도 높음)\n\n전일 대비 -0.08% 변동. 변동성(ATR) 6.0%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
+      "comment": "📌 [내일 예측] 🚀 예상 변동 +3.76% (목표가 1,221,280, 신뢰도 높음)\n\n전일 대비 +0.00% 변동. 변동성(ATR) 6.0%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
     },
     {
       "symbol": "009150.KS",
       "name": "삼성전기",
       "cat": "Korea",
       "sector": "semiconductor",
-      "price": 934000.0,
-      "change": 0.54,
+      "price": 935000.0,
+      "change": 0.65,
       "tech": {
-        "rsi": 45.4,
-        "macd": 6164.252,
-        "bb": 42.5,
-        "stoch_k": 43.7,
+        "rsi": 45.5,
+        "macd": 6228.069,
+        "bb": 43.0,
+        "stoch_k": 44.4,
         "ma_trend": "강한 역배열",
-        "atr_pct": 5.8
+        "atr_pct": 5.79
       },
       "sparkline": [
         855000.0,
@@ -820,24 +820,24 @@
         1000000.0,
         943000.0,
         929000.0,
-        934000.0
+        935000.0
       ],
       "ok": true,
       "beta": 1.43,
       "prediction": {
         "expected_change_pct": 3.47,
-        "expected_price": 966442.02,
+        "expected_price": 967434.68,
         "confidence": "HIGH",
         "method": "beta+sector+tech",
         "components": {
           "base_kospi_effect": 3.06,
-          "sector_adjustment": 0.413,
+          "sector_adjustment": 0.409,
           "tech_modifier": 0.0
         },
         "beta_used": 1.43,
         "warning": null
       },
-      "comment": "📌 [내일 예측] 🚀 예상 변동 +3.47% (목표가 966,442, 신뢰도 높음)\n\n전일 대비 +0.54% 변동. 변동성(ATR) 5.8%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
+      "comment": "📌 [내일 예측] 🚀 예상 변동 +3.47% (목표가 967,435, 신뢰도 높음)\n\n전일 대비 +0.65% 변동. 변동성(ATR) 5.8%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
     },
     {
       "symbol": "005930.KS",
@@ -889,34 +889,98 @@
       "ok": true,
       "beta": 1.264,
       "prediction": {
-        "expected_change_pct": 3.12,
-        "expected_price": 189015.68,
+        "expected_change_pct": 3.11,
+        "expected_price": 189007.43,
         "confidence": "HIGH",
         "method": "beta+sector+tech",
         "components": {
           "base_kospi_effect": 2.705,
-          "sector_adjustment": 0.413,
+          "sector_adjustment": 0.409,
           "tech_modifier": 0.0
         },
         "beta_used": 1.264,
         "warning": null
       },
-      "comment": "📌 [내일 예측] 🚀 예상 변동 +3.12% (목표가 189,016, 신뢰도 높음)\n\n전일 대비 +1.38% 변동. 변동성(ATR) 4.1%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
+      "comment": "📌 [내일 예측] 🚀 예상 변동 +3.11% (목표가 189,007, 신뢰도 높음)\n\n전일 대비 +1.38% 변동. 변동성(ATR) 4.1%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
+    },
+    {
+      "symbol": "006400.KS",
+      "name": "삼성SDI",
+      "cat": "Korea",
+      "sector": "battery",
+      "price": 428250.0,
+      "change": -0.75,
+      "tech": {
+        "rsi": 43.9,
+        "macd": -2879.103,
+        "bb": -0.8,
+        "stoch_k": 0.4,
+        "ma_trend": "강한 역배열",
+        "atr_pct": 5.89
+      },
+      "sparkline": [
+        478000.0,
+        462500.0,
+        445000.0,
+        434500.0,
+        428500.0,
+        402500.0,
+        396000.0,
+        450000.0,
+        418000.0,
+        418000.0,
+        452500.0,
+        470500.0,
+        474500.0,
+        464500.0,
+        478500.0,
+        451000.0,
+        441500.0,
+        474500.0,
+        463000.0,
+        473000.0,
+        453500.0,
+        484500.0,
+        477000.0,
+        485500.0,
+        474500.0,
+        470000.0,
+        470000.0,
+        441000.0,
+        431500.0,
+        428250.0
+      ],
+      "ok": true,
+      "beta": 0.947,
+      "prediction": {
+        "expected_change_pct": 2.88,
+        "expected_price": 440604.87,
+        "confidence": "HIGH",
+        "method": "beta+sector+tech",
+        "components": {
+          "base_kospi_effect": 2.027,
+          "sector_adjustment": 0.554,
+          "tech_modifier": 15.0
+        },
+        "beta_used": 0.947,
+        "warning": null
+      },
+      "comment": "📌 [내일 예측] 🚀 예상 변동 +2.88% (목표가 440,605, 신뢰도 높음)\n\n전일 대비 -0.75% 변동. 추세 붕괴 + 하락 모멘텀 가중. 바닥 확인 우선. 📉"
     },
     {
       "symbol": "247540.KQ",
       "name": "에코프로비엠",
       "cat": "Korea",
       "sector": "battery",
-      "price": 95800.0,
-      "change": 0.31,
+      "price": 95700.0,
+      "change": 0.21,
       "tech": {
-        "rsi": 59.4,
-        "macd": 152.468,
-        "bb": 52.9,
-        "stoch_k": 59.0,
+        "rsi": 59.3,
+        "macd": 146.086,
+        "bb": 52.2,
+        "stoch_k": 58.5,
         "ma_trend": "역배열 약세",
-        "atr_pct": 6.13
+        "atr_pct": 6.14
       },
       "sparkline": [
         90800.0,
@@ -948,24 +1012,24 @@
         100000.0,
         96300.0,
         95500.0,
-        95800.0
+        95700.0
       ],
       "ok": true,
       "beta": 1.08,
       "prediction": {
-        "expected_change_pct": 2.83,
-        "expected_price": 98514.21,
+        "expected_change_pct": 2.87,
+        "expected_price": 98442.38,
         "confidence": "HIGH",
         "method": "beta+sector+tech",
         "components": {
           "base_kospi_effect": 2.311,
-          "sector_adjustment": 0.522,
+          "sector_adjustment": 0.554,
           "tech_modifier": 0.0
         },
         "beta_used": 1.08,
         "warning": null
       },
-      "comment": "📌 [내일 예측] 🚀 예상 변동 +2.83% (목표가 98,514, 신뢰도 높음)\n\n전일 대비 +0.31% 변동. 변동성(ATR) 6.1%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
+      "comment": "📌 [내일 예측] 🚀 예상 변동 +2.87% (목표가 98,442, 신뢰도 높음)\n\n전일 대비 +0.21% 변동. 변동성(ATR) 6.1%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
     },
     {
       "symbol": "058470.KQ",
@@ -980,7 +1044,7 @@
         "bb": 32.8,
         "stoch_k": 39.7,
         "ma_trend": "강한 역배열",
-        "atr_pct": 5.14
+        "atr_pct": 5.15
       },
       "sparkline": [
         51600.0,
@@ -1018,33 +1082,33 @@
       "beta": 1.126,
       "prediction": {
         "expected_change_pct": 2.82,
-        "expected_price": 53776.37,
+        "expected_price": 53774.02,
         "confidence": "HIGH",
         "method": "beta+sector+tech",
         "components": {
           "base_kospi_effect": 2.41,
-          "sector_adjustment": 0.413,
+          "sector_adjustment": 0.409,
           "tech_modifier": 0.0
         },
         "beta_used": 1.126,
         "warning": null
       },
-      "comment": "📌 [내일 예측] 🚀 예상 변동 +2.82% (목표가 53,776, 신뢰도 높음)\n\n전일 대비 -0.95% 변동. 변동성(ATR) 5.1%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
+      "comment": "📌 [내일 예측] 🚀 예상 변동 +2.82% (목표가 53,774, 신뢰도 높음)\n\n전일 대비 -0.95% 변동. 변동성(ATR) 5.2%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
     },
     {
       "symbol": "086520.KQ",
       "name": "에코프로",
       "cat": "Korea",
       "sector": "battery",
-      "price": 69300.0,
-      "change": -1.28,
+      "price": 68900.0,
+      "change": -1.85,
       "tech": {
-        "rsi": 48.4,
-        "macd": -162.69,
-        "bb": 10.9,
-        "stoch_k": 17.7,
+        "rsi": 47.6,
+        "macd": -188.217,
+        "bb": 6.8,
+        "stoch_k": 13.5,
         "ma_trend": "강한 역배열",
-        "atr_pct": 5.19
+        "atr_pct": 5.26
       },
       "sparkline": [
         72700.0,
@@ -1076,39 +1140,39 @@
         72300.0,
         71500.0,
         70200.0,
-        69300.0
+        68900.0
       ],
       "ok": true,
       "beta": 1.006,
       "prediction": {
-        "expected_change_pct": 2.67,
-        "expected_price": 71153.66,
+        "expected_change_pct": 2.71,
+        "expected_price": 70765.29,
         "confidence": "HIGH",
         "method": "beta+sector+tech",
         "components": {
           "base_kospi_effect": 2.153,
-          "sector_adjustment": 0.522,
+          "sector_adjustment": 0.554,
           "tech_modifier": 0.0
         },
         "beta_used": 1.006,
         "warning": null
       },
-      "comment": "📌 [내일 예측] 🚀 예상 변동 +2.67% (목표가 71,154, 신뢰도 높음)\n\n전일 대비 -1.28% 변동. 추세 붕괴 + 하락 모멘텀 가중. 바닥 확인 우선. 📉"
+      "comment": "📌 [내일 예측] 🚀 예상 변동 +2.71% (목표가 70,765, 신뢰도 높음)\n\n전일 대비 -1.85% 변동. 추세 붕괴 + 하락 모멘텀 가중. 바닥 확인 우선. 📉"
     },
     {
       "symbol": "028260.KS",
       "name": "삼성물산",
       "cat": "Korea",
       "sector": "general",
-      "price": 321500.0,
-      "change": 0.94,
+      "price": 318500.0,
+      "change": 0.0,
       "tech": {
-        "rsi": 64.2,
-        "macd": 3530.716,
-        "bb": 88.6,
-        "stoch_k": 87.1,
+        "rsi": 63.3,
+        "macd": 3339.263,
+        "bb": 84.6,
+        "stoch_k": 81.9,
         "ma_trend": "정배열 상승",
-        "atr_pct": 4.83
+        "atr_pct": 4.88
       },
       "sparkline": [
         285000.0,
@@ -1140,103 +1204,39 @@
         316000.0,
         313500.0,
         318500.0,
-        321500.0
+        318500.0
       ],
       "ok": true,
-      "beta": 1.087,
+      "beta": 1.086,
       "prediction": {
         "expected_change_pct": 2.57,
-        "expected_price": 329769.56,
+        "expected_price": 326685.58,
         "confidence": "HIGH",
         "method": "beta+sector+tech",
         "components": {
-          "base_kospi_effect": 2.326,
+          "base_kospi_effect": 2.324,
           "sector_adjustment": 0.246,
           "tech_modifier": 0.0
         },
-        "beta_used": 1.087,
+        "beta_used": 1.086,
         "warning": null
       },
-      "comment": "📌 [내일 예측] 🚀 예상 변동 +2.57% (목표가 329,770, 신뢰도 높음)\n\n전일 대비 +0.94% 변동. 이동평균선 정배열과 MACD 상승 결합 → 강력한 주도주 흐름. 🚀"
-    },
-    {
-      "symbol": "006400.KS",
-      "name": "삼성SDI",
-      "cat": "Korea",
-      "sector": "battery",
-      "price": 430500.0,
-      "change": -0.23,
-      "tech": {
-        "rsi": 44.5,
-        "macd": -2735.513,
-        "bb": 1.7,
-        "stoch_k": 2.3,
-        "ma_trend": "강한 역배열",
-        "atr_pct": 5.84
-      },
-      "sparkline": [
-        478000.0,
-        462500.0,
-        445000.0,
-        434500.0,
-        428500.0,
-        402500.0,
-        396000.0,
-        450000.0,
-        418000.0,
-        418000.0,
-        452500.0,
-        470500.0,
-        474500.0,
-        464500.0,
-        478500.0,
-        451000.0,
-        441500.0,
-        474500.0,
-        463000.0,
-        473000.0,
-        453500.0,
-        484500.0,
-        477000.0,
-        485500.0,
-        474500.0,
-        470000.0,
-        470000.0,
-        441000.0,
-        431500.0,
-        430500.0
-      ],
-      "ok": true,
-      "beta": 0.948,
-      "prediction": {
-        "expected_change_pct": 2.55,
-        "expected_price": 441480.85,
-        "confidence": "HIGH",
-        "method": "beta+sector+tech",
-        "components": {
-          "base_kospi_effect": 2.029,
-          "sector_adjustment": 0.522,
-          "tech_modifier": 0.0
-        },
-        "beta_used": 0.948,
-        "warning": null
-      },
-      "comment": "📌 [내일 예측] 🚀 예상 변동 +2.55% (목표가 441,481, 신뢰도 높음)\n\n전일 대비 -0.23% 변동. 추세 붕괴 + 하락 모멘텀 가중. 바닥 확인 우선. 📉"
+      "comment": "📌 [내일 예측] 🚀 예상 변동 +2.57% (목표가 326,686, 신뢰도 높음)\n\n전일 대비 +0.00% 변동. 이동평균선 정배열과 MACD 상승 결합 → 강력한 주도주 흐름. 🚀"
     },
     {
       "symbol": "196170.KQ",
       "name": "알테오젠",
       "cat": "Korea",
       "sector": "bio",
-      "price": 178400.0,
-      "change": -1.05,
+      "price": 177800.0,
+      "change": -1.39,
       "tech": {
-        "rsi": 45.4,
-        "macd": 1129.236,
-        "bb": 32.7,
-        "stoch_k": 52.4,
+        "rsi": 44.8,
+        "macd": 1090.945,
+        "bb": 30.4,
+        "stoch_k": 49.5,
         "ma_trend": "강한 역배열",
-        "atr_pct": 5.07
+        "atr_pct": 5.12
       },
       "sparkline": [
         176200.0,
@@ -1268,13 +1268,13 @@
         182300.0,
         180500.0,
         180300.0,
-        178400.0
+        177800.0
       ],
       "ok": true,
       "beta": 0.486,
       "prediction": {
         "expected_change_pct": 2.06,
-        "expected_price": 182070.29,
+        "expected_price": 181457.95,
         "confidence": "MEDIUM",
         "method": "beta+sector+tech",
         "components": {
@@ -1285,22 +1285,22 @@
         "beta_used": 0.486,
         "warning": null
       },
-      "comment": "📌 [내일 예측] 🚀 예상 변동 +2.06% (목표가 182,070, 신뢰도 보통)\n\n전일 대비 -1.05% 변동. 변동성(ATR) 5.1%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
+      "comment": "📌 [내일 예측] 🚀 예상 변동 +2.06% (목표가 181,458, 신뢰도 보통)\n\n전일 대비 -1.39% 변동. 변동성(ATR) 5.1%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
     },
     {
       "symbol": "^TWII",
       "name": "대만 가권지수",
       "cat": "Asia",
       "sector": "index",
-      "price": 37943.06,
-      "change": 1.8,
+      "price": 38040.12,
+      "change": 2.06,
       "tech": {
-        "rsi": 37.7,
-        "macd": 161.322,
-        "bb": 35.7,
-        "stoch_k": 55.2,
+        "rsi": 38.2,
+        "macd": 167.516,
+        "bb": 37.0,
+        "stoch_k": 56.9,
         "ma_trend": "강한 역배열",
-        "atr_pct": 3.41
+        "atr_pct": 3.44
       },
       "sparkline": [
         43675.1211,
@@ -1332,11 +1332,11 @@
         39520.6914,
         38667.4883,
         37271.1289,
-        37943.0586
+        38040.1211
       ],
       "ok": true,
       "prediction": null,
-      "comment": "전일 대비 +1.80% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
+      "comment": "전일 대비 +2.06% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
     },
     {
       "symbol": "SOXX",
@@ -1394,15 +1394,15 @@
       "name": "LG에너지솔루션",
       "cat": "Korea",
       "sector": "battery",
-      "price": 342500.0,
-      "change": -2.0,
+      "price": 341000.0,
+      "change": -2.43,
       "tech": {
-        "rsi": 65.5,
-        "macd": 2294.185,
-        "bb": 60.7,
-        "stoch_k": 69.0,
+        "rsi": 64.6,
+        "macd": 2198.459,
+        "bb": 58.6,
+        "stoch_k": 66.9,
         "ma_trend": "강한 역배열",
-        "atr_pct": 4.71
+        "atr_pct": 4.75
       },
       "sparkline": [
         324500.0,
@@ -1434,24 +1434,24 @@
         352000.0,
         350500.0,
         349500.0,
-        342500.0
+        341000.0
       ],
       "ok": true,
-      "beta": 0.452,
+      "beta": 0.451,
       "prediction": {
-        "expected_change_pct": 1.49,
-        "expected_price": 347600.78,
+        "expected_change_pct": 1.52,
+        "expected_price": 346181.63,
         "confidence": "HIGH",
         "method": "beta+sector+tech",
         "components": {
-          "base_kospi_effect": 0.967,
-          "sector_adjustment": 0.522,
+          "base_kospi_effect": 0.965,
+          "sector_adjustment": 0.554,
           "tech_modifier": 0.0
         },
-        "beta_used": 0.452,
+        "beta_used": 0.451,
         "warning": null
       },
-      "comment": "📌 [내일 예측] 📈 예상 변동 +1.49% (목표가 347,601, 신뢰도 높음)\n\n전일 대비 -2.00% 변동. 변동성(ATR) 4.7%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
+      "comment": "📌 [내일 예측] 🚀 예상 변동 +1.52% (목표가 346,182, 신뢰도 높음)\n\n전일 대비 -2.43% 변동. 변동성(ATR) 4.8%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
     },
     {
       "symbol": "^GDAXI",
@@ -1569,17 +1569,132 @@
       "comment": "📌 [내일 예측] 📈 예상 변동 +1.34% (목표가 28,374, 신뢰도 보통)\n\n전일 대비 -1.93% 변동. 변동성(ATR) 4.0%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
     },
     {
+      "symbol": "GC=F",
+      "name": "금 선물",
+      "cat": "Macro_Predict",
+      "sector": "general",
+      "price": 3653.7,
+      "change": 1.29,
+      "tech": {
+        "rsi": 39.5,
+        "macd": 2.392,
+        "bb": 35.0,
+        "stoch_k": 23.5,
+        "ma_trend": "강한 역배열",
+        "atr_pct": 2.65
+      },
+      "sparkline": [
+        4000.5,
+        3885.3,
+        3886.3,
+        3853.0,
+        3864.2,
+        3741.8999,
+        3685.5,
+        3515.3999,
+        3651.3999,
+        3561.8999,
+        3535.8,
+        3639.6001,
+        3665.8,
+        3627.7,
+        3679.5,
+        3770.8999,
+        3783.3,
+        3784.8,
+        3797.1001,
+        3801.8,
+        3745.8,
+        3743.7,
+        3689.6001,
+        3738.1001,
+        3638.8,
+        3734.6001,
+        3677.8999,
+        3635.8999,
+        3607.3,
+        3653.7
+      ],
+      "ok": true,
+      "prediction": null,
+      "comment": "전일 대비 +1.29% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
+    },
+    {
+      "symbol": "005380.KS",
+      "name": "현대차",
+      "cat": "Korea",
+      "sector": "auto",
+      "price": 327000.0,
+      "change": 3.32,
+      "tech": {
+        "rsi": 83.2,
+        "macd": 7119.499,
+        "bb": 108.1,
+        "stoch_k": 86.1,
+        "ma_trend": "강한 역배열",
+        "atr_pct": 4.62
+      },
+      "sparkline": [
+        266898.6562,
+        262937.25,
+        256500.0,
+        264422.7812,
+        264917.9688,
+        252538.6094,
+        245111.0,
+        272345.5625,
+        266898.6562,
+        256500.0,
+        269000.0,
+        282000.0,
+        280000.0,
+        273500.0,
+        280000.0,
+        269500.0,
+        268000.0,
+        270500.0,
+        274500.0,
+        278000.0,
+        271500.0,
+        271000.0,
+        269000.0,
+        266000.0,
+        265000.0,
+        272500.0,
+        314000.0,
+        316000.0,
+        316500.0,
+        327000.0
+      ],
+      "ok": true,
+      "beta": 0.673,
+      "prediction": {
+        "expected_change_pct": 1.25,
+        "expected_price": 331091.23,
+        "confidence": "HIGH",
+        "method": "beta+sector+tech",
+        "components": {
+          "base_kospi_effect": 1.44,
+          "sector_adjustment": 0.333,
+          "tech_modifier": -36.3
+        },
+        "beta_used": 0.673,
+        "warning": null
+      },
+      "comment": "📌 [내일 예측] 📈 예상 변동 +1.25% (목표가 331,091, 신뢰도 높음)\n\n전일 대비 +3.32% 변동. RSI와 볼린저밴드 모두 '극단적 과열' 신호. 차익 실현 압력에 주의. 🔥"
+    },
+    {
       "symbol": "NQ=F",
       "name": "나스닥 100 선물",
       "cat": "Macro_Predict",
       "sector": "general",
-      "price": 28160.0,
-      "change": 1.24,
+      "price": 28157.5,
+      "change": 1.23,
       "tech": {
         "rsi": 53.9,
-        "macd": 272.436,
-        "bb": 91.2,
-        "stoch_k": 93.5,
+        "macd": 272.276,
+        "bb": 91.1,
+        "stoch_k": 93.4,
         "ma_trend": "강한 역배열",
         "atr_pct": 2.71
       },
@@ -1613,75 +1728,62 @@
         27370.6797,
         28177.5,
         27814.5,
-        28160.0
+        28157.5
       ],
       "ok": true,
       "prediction": null,
-      "comment": "전일 대비 +1.24% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
+      "comment": "전일 대비 +1.23% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
     },
     {
-      "symbol": "005380.KS",
-      "name": "현대차",
+      "symbol": "^KQ11",
+      "name": "KOSDAQ 종합지수",
       "cat": "Korea",
-      "sector": "auto",
-      "price": 329500.0,
-      "change": 4.11,
+      "sector": "index",
+      "price": 735.71,
+      "change": -1.15,
       "tech": {
-        "rsi": 83.7,
-        "macd": 7279.043,
-        "bb": 110.2,
-        "stoch_k": 89.2,
-        "ma_trend": "강한 역배열",
-        "atr_pct": 4.58
+        "rsi": 44.9,
+        "macd": 3.077,
+        "bb": 57.8,
+        "stoch_k": 60.1,
+        "ma_trend": "역배열 약세",
+        "atr_pct": 3.36
       },
       "sparkline": [
-        266898.6562,
-        262937.25,
-        256500.0,
-        264422.7812,
-        264917.9688,
-        252538.6094,
-        245111.0,
-        272345.5625,
-        266898.6562,
-        256500.0,
-        269000.0,
-        282000.0,
-        280000.0,
-        273500.0,
-        280000.0,
-        269500.0,
-        268000.0,
-        270500.0,
-        274500.0,
-        278000.0,
-        271500.0,
-        271000.0,
-        269000.0,
-        266000.0,
-        265000.0,
-        272500.0,
-        314000.0,
-        316000.0,
-        316500.0,
-        329500.0
+        696.53,
+        699.66,
+        665.65,
+        650.06,
+        662.81,
+        684.81,
+        645.68,
+        635.45,
+        665.88,
+        650.64,
+        655.71,
+        708.99,
+        736.55,
+        731.72,
+        732.2,
+        756.13,
+        711.39,
+        707.27,
+        729.53,
+        724.63,
+        733.78,
+        707.88,
+        734.17,
+        740.52,
+        732.52,
+        743.46,
+        746.92,
+        759.19,
+        744.27,
+        735.71
       ],
       "ok": true,
-      "beta": 0.674,
-      "prediction": {
-        "expected_change_pct": 1.24,
-        "expected_price": 333595.37,
-        "confidence": "HIGH",
-        "method": "beta+sector+tech",
-        "components": {
-          "base_kospi_effect": 1.442,
-          "sector_adjustment": 0.323,
-          "tech_modifier": -36.3
-        },
-        "beta_used": 0.674,
-        "warning": null
-      },
-      "comment": "📌 [내일 예측] 📈 예상 변동 +1.24% (목표가 333,595, 신뢰도 높음)\n\n전일 대비 +4.11% 변동. RSI와 볼린저밴드 모두 '극단적 과열' 신호. 차익 실현 압력에 주의. 🔥"
+      "prediction": null,
+      "comment": "전일 대비 -1.15% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
     },
     {
       "symbol": "068270.KS",
@@ -1797,57 +1899,6 @@
       "ok": true,
       "prediction": null,
       "comment": "전일 대비 +1.14% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
-    },
-    {
-      "symbol": "GC=F",
-      "name": "금 선물",
-      "cat": "Macro_Predict",
-      "sector": "general",
-      "price": 3647.9,
-      "change": 1.13,
-      "tech": {
-        "rsi": 38.9,
-        "macd": 2.022,
-        "bb": 33.2,
-        "stoch_k": 21.5,
-        "ma_trend": "강한 역배열",
-        "atr_pct": 2.64
-      },
-      "sparkline": [
-        4000.5,
-        3885.3,
-        3886.3,
-        3853.0,
-        3864.2,
-        3741.8999,
-        3685.5,
-        3515.3999,
-        3651.3999,
-        3561.8999,
-        3535.8,
-        3639.6001,
-        3665.8,
-        3627.7,
-        3679.5,
-        3770.8999,
-        3783.3,
-        3784.8,
-        3797.1001,
-        3801.8,
-        3745.8,
-        3743.7,
-        3689.6001,
-        3738.1001,
-        3638.8,
-        3734.6001,
-        3677.8999,
-        3635.8999,
-        3607.3,
-        3647.8999
-      ],
-      "ok": true,
-      "prediction": null,
-      "comment": "전일 대비 +1.13% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
     },
     {
       "symbol": "^STOXX50E",
@@ -2003,70 +2054,19 @@
       "comment": "전일 대비 +1.07% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
     },
     {
-      "symbol": "^KQ11",
-      "name": "KOSDAQ 종합지수",
-      "cat": "Korea",
-      "sector": "index",
-      "price": 736.73,
-      "change": -1.01,
-      "tech": {
-        "rsi": 45.2,
-        "macd": 3.142,
-        "bb": 58.9,
-        "stoch_k": 61.4,
-        "ma_trend": "역배열 약세",
-        "atr_pct": 3.34
-      },
-      "sparkline": [
-        696.53,
-        699.66,
-        665.65,
-        650.06,
-        662.81,
-        684.81,
-        645.68,
-        635.45,
-        665.88,
-        650.64,
-        655.71,
-        708.99,
-        736.55,
-        731.72,
-        732.2,
-        756.13,
-        711.39,
-        707.27,
-        729.53,
-        724.63,
-        733.78,
-        707.88,
-        734.17,
-        740.52,
-        732.52,
-        743.46,
-        746.92,
-        759.19,
-        744.27,
-        736.73
-      ],
-      "ok": true,
-      "prediction": null,
-      "comment": "전일 대비 -1.01% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
-    },
-    {
       "symbol": "035420.KS",
       "name": "NAVER",
       "cat": "Korea",
       "sector": "platform",
-      "price": 159400.0,
-      "change": 1.66,
+      "price": 158900.0,
+      "change": 1.34,
       "tech": {
-        "rsi": 46.0,
-        "macd": 663.398,
-        "bb": 48.8,
-        "stoch_k": 62.1,
+        "rsi": 45.3,
+        "macd": 631.489,
+        "bb": 46.8,
+        "stoch_k": 59.8,
         "ma_trend": "강한 역배열",
-        "atr_pct": 3.29
+        "atr_pct": 3.3
       },
       "sparkline": [
         172500.0,
@@ -2098,24 +2098,24 @@
         156600.0,
         155800.0,
         156800.0,
-        159400.0
+        158900.0
       ],
       "ok": true,
       "beta": 0.354,
       "prediction": {
         "expected_change_pct": 0.99,
-        "expected_price": 160985.33,
+        "expected_price": 160479.4,
         "confidence": "MEDIUM",
         "method": "beta+sector+tech",
         "components": {
           "base_kospi_effect": 0.758,
-          "sector_adjustment": 0.237,
+          "sector_adjustment": 0.236,
           "tech_modifier": 0.0
         },
         "beta_used": 0.354,
         "warning": null
       },
-      "comment": "📌 [내일 예측] 📈 예상 변동 +0.99% (목표가 160,985, 신뢰도 보통)\n\n전일 대비 +1.66% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
+      "comment": "📌 [내일 예측] 📈 예상 변동 +0.99% (목표가 160,479, 신뢰도 보통)\n\n전일 대비 +1.34% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
     },
     {
       "symbol": "^FTSE",
@@ -2173,15 +2173,15 @@
       "name": "삼성바이오로직스",
       "cat": "Korea",
       "sector": "bio",
-      "price": 1428000.0,
-      "change": -0.83,
+      "price": 1432000.0,
+      "change": -0.56,
       "tech": {
-        "rsi": 61.8,
-        "macd": 3622.997,
-        "bb": 67.5,
-        "stoch_k": 56.0,
+        "rsi": 62.3,
+        "macd": 3878.268,
+        "bb": 69.0,
+        "stoch_k": 57.9,
         "ma_trend": "정배열 상승",
-        "atr_pct": 4.14
+        "atr_pct": 4.13
       },
       "sparkline": [
         1411000.0,
@@ -2213,13 +2213,13 @@
         1365000.0,
         1405000.0,
         1440000.0,
-        1428000.0
+        1432000.0
       ],
       "ok": true,
       "beta": -0.038,
       "prediction": {
         "expected_change_pct": 0.94,
-        "expected_price": 1441365.79,
+        "expected_price": 1445403.23,
         "confidence": "MEDIUM",
         "method": "beta+sector+tech",
         "components": {
@@ -2230,7 +2230,71 @@
         "beta_used": -0.038,
         "warning": null
       },
-      "comment": "📌 [내일 예측] 📈 예상 변동 +0.94% (목표가 1,441,366, 신뢰도 보통)\n\n전일 대비 -0.83% 변동. 이동평균선 정배열과 MACD 상승 결합 → 강력한 주도주 흐름. 🚀"
+      "comment": "📌 [내일 예측] 📈 예상 변동 +0.94% (목표가 1,445,403, 신뢰도 보통)\n\n전일 대비 -0.56% 변동. 이동평균선 정배열과 MACD 상승 결합 → 강력한 주도주 흐름. 🚀"
+    },
+    {
+      "symbol": "000270.KS",
+      "name": "기아",
+      "cat": "Korea",
+      "sector": "auto",
+      "price": 112700.0,
+      "change": 2.55,
+      "tech": {
+        "rsi": 74.8,
+        "macd": 1783.09,
+        "bb": 117.0,
+        "stoch_k": 91.0,
+        "ma_trend": "역배열 약세",
+        "atr_pct": 3.45
+      },
+      "sparkline": [
+        94600.0,
+        95000.0,
+        92100.0,
+        92200.0,
+        91500.0,
+        88200.0,
+        86400.0,
+        95600.0,
+        96000.0,
+        93700.0,
+        94700.0,
+        99000.0,
+        98700.0,
+        98200.0,
+        99000.0,
+        97900.0,
+        100000.0,
+        100500.0,
+        98000.0,
+        98200.0,
+        97400.0,
+        99400.0,
+        98900.0,
+        96100.0,
+        95200.0,
+        96300.0,
+        103200.0,
+        107000.0,
+        109900.0,
+        112700.0
+      ],
+      "ok": true,
+      "beta": 0.338,
+      "prediction": {
+        "expected_change_pct": 0.87,
+        "expected_price": 113685.05,
+        "confidence": "HIGH",
+        "method": "beta+sector+tech",
+        "components": {
+          "base_kospi_effect": 0.723,
+          "sector_adjustment": 0.333,
+          "tech_modifier": -25.2
+        },
+        "beta_used": 0.338,
+        "warning": null
+      },
+      "comment": "📌 [내일 예측] 📈 예상 변동 +0.87% (목표가 113,685, 신뢰도 높음)\n\n전일 대비 +2.55% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
     },
     {
       "symbol": "^GSPC",
@@ -2284,70 +2348,6 @@
       "comment": "전일 대비 +0.82% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
     },
     {
-      "symbol": "000270.KS",
-      "name": "기아",
-      "cat": "Korea",
-      "sector": "auto",
-      "price": 113400.0,
-      "change": 3.18,
-      "tech": {
-        "rsi": 75.4,
-        "macd": 1827.762,
-        "bb": 119.0,
-        "stoch_k": 94.3,
-        "ma_trend": "역배열 약세",
-        "atr_pct": 3.43
-      },
-      "sparkline": [
-        94600.0,
-        95000.0,
-        92100.0,
-        92200.0,
-        91500.0,
-        88200.0,
-        86400.0,
-        95600.0,
-        96000.0,
-        93700.0,
-        94700.0,
-        99000.0,
-        98700.0,
-        98200.0,
-        99000.0,
-        97900.0,
-        100000.0,
-        100500.0,
-        98000.0,
-        98200.0,
-        97400.0,
-        99400.0,
-        98900.0,
-        96100.0,
-        95200.0,
-        96300.0,
-        103200.0,
-        107000.0,
-        109900.0,
-        113400.0
-      ],
-      "ok": true,
-      "beta": 0.339,
-      "prediction": {
-        "expected_change_pct": 0.79,
-        "expected_price": 114291.19,
-        "confidence": "HIGH",
-        "method": "beta+sector+tech",
-        "components": {
-          "base_kospi_effect": 0.725,
-          "sector_adjustment": 0.323,
-          "tech_modifier": -36.3
-        },
-        "beta_used": 0.339,
-        "warning": null
-      },
-      "comment": "📌 [내일 예측] 📈 예상 변동 +0.79% (목표가 114,291, 신뢰도 높음)\n\n전일 대비 +3.18% 변동. RSI와 볼린저밴드 모두 '극단적 과열' 신호. 차익 실현 압력에 주의. 🔥"
-    },
-    {
       "symbol": "035720.KS",
       "name": "카카오",
       "cat": "Korea",
@@ -2397,98 +2397,34 @@
       "ok": true,
       "beta": 0.247,
       "prediction": {
-        "expected_change_pct": 0.77,
-        "expected_price": 31388.48,
+        "expected_change_pct": 0.76,
+        "expected_price": 31388.29,
         "confidence": "MEDIUM",
         "method": "beta+sector+tech",
         "components": {
           "base_kospi_effect": 0.529,
-          "sector_adjustment": 0.237,
+          "sector_adjustment": 0.236,
           "tech_modifier": 0.0
         },
         "beta_used": 0.247,
         "warning": null
       },
-      "comment": "📌 [내일 예측] 📈 예상 변동 +0.77% (목표가 31,388, 신뢰도 보통)\n\n전일 대비 +1.47% 변동. 변동성(ATR) 4.0%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
-    },
-    {
-      "symbol": "329180.KS",
-      "name": "HD현대중공업",
-      "cat": "Korea",
-      "sector": "shipbuilding",
-      "price": 280000.0,
-      "change": -0.88,
-      "tech": {
-        "rsi": 71.2,
-        "macd": 4336.174,
-        "bb": 88.4,
-        "stoch_k": 83.1,
-        "ma_trend": "강한 역배열",
-        "atr_pct": 4.41
-      },
-      "sparkline": [
-        271000.0,
-        270000.0,
-        256500.0,
-        255500.0,
-        261500.0,
-        247000.0,
-        238500.0,
-        250500.0,
-        243500.0,
-        238500.0,
-        250500.0,
-        256500.0,
-        259500.0,
-        261500.0,
-        272500.0,
-        253500.0,
-        252000.0,
-        260500.0,
-        264000.0,
-        265000.0,
-        259500.0,
-        267500.0,
-        266000.0,
-        264000.0,
-        259000.0,
-        275000.0,
-        276000.0,
-        280000.0,
-        282500.0,
-        280000.0
-      ],
-      "ok": true,
-      "beta": 0.534,
-      "prediction": {
-        "expected_change_pct": 0.72,
-        "expected_price": 282023.64,
-        "confidence": "MEDIUM",
-        "method": "beta+sector+tech",
-        "components": {
-          "base_kospi_effect": 1.143,
-          "sector_adjustment": -0.283,
-          "tech_modifier": -12.0
-        },
-        "beta_used": 0.534,
-        "warning": null
-      },
-      "comment": "📌 [내일 예측] 📈 예상 변동 +0.72% (목표가 282,024, 신뢰도 보통)\n\n전일 대비 -0.88% 변동. 변동성(ATR) 4.4%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
+      "comment": "📌 [내일 예측] 📈 예상 변동 +0.76% (목표가 31,388, 신뢰도 보통)\n\n전일 대비 +1.47% 변동. 변동성(ATR) 4.0%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
     },
     {
       "symbol": "105560.KS",
       "name": "KB금융",
       "cat": "Korea",
       "sector": "finance",
-      "price": 143700.0,
-      "change": 0.7,
+      "price": 144300.0,
+      "change": 1.12,
       "tech": {
-        "rsi": 42.6,
-        "macd": 102.144,
-        "bb": 45.0,
-        "stoch_k": 53.1,
+        "rsi": 43.5,
+        "macd": 140.435,
+        "bb": 47.3,
+        "stoch_k": 55.1,
         "ma_trend": "강한 역배열",
-        "atr_pct": 3.7
+        "atr_pct": 3.68
       },
       "sparkline": [
         159000.0,
@@ -2520,24 +2456,88 @@
         140200.0,
         140100.0,
         142700.0,
-        143700.0
+        144300.0
       ],
       "ok": true,
-      "beta": 0.259,
+      "beta": 0.26,
       "prediction": {
-        "expected_change_pct": 0.71,
-        "expected_price": 144725.82,
+        "expected_change_pct": 0.72,
+        "expected_price": 145333.19,
         "confidence": "HIGH",
         "method": "beta+sector+tech",
         "components": {
-          "base_kospi_effect": 0.554,
+          "base_kospi_effect": 0.556,
           "sector_adjustment": 0.16,
           "tech_modifier": 0.0
         },
-        "beta_used": 0.259,
+        "beta_used": 0.26,
         "warning": null
       },
-      "comment": "📌 [내일 예측] 📈 예상 변동 +0.71% (목표가 144,726, 신뢰도 높음)\n\n전일 대비 +0.70% 변동. 변동성(ATR) 3.7%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
+      "comment": "📌 [내일 예측] 📈 예상 변동 +0.72% (목표가 145,333, 신뢰도 높음)\n\n전일 대비 +1.12% 변동. 변동성(ATR) 3.7%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
+    },
+    {
+      "symbol": "329180.KS",
+      "name": "HD현대중공업",
+      "cat": "Korea",
+      "sector": "shipbuilding",
+      "price": 279000.0,
+      "change": -1.24,
+      "tech": {
+        "rsi": 70.1,
+        "macd": 4272.357,
+        "bb": 86.2,
+        "stoch_k": 80.9,
+        "ma_trend": "강한 역배열",
+        "atr_pct": 4.45
+      },
+      "sparkline": [
+        271000.0,
+        270000.0,
+        256500.0,
+        255500.0,
+        261500.0,
+        247000.0,
+        238500.0,
+        250500.0,
+        243500.0,
+        238500.0,
+        250500.0,
+        256500.0,
+        259500.0,
+        261500.0,
+        272500.0,
+        253500.0,
+        252000.0,
+        260500.0,
+        264000.0,
+        265000.0,
+        259500.0,
+        267500.0,
+        266000.0,
+        264000.0,
+        259000.0,
+        275000.0,
+        276000.0,
+        280000.0,
+        282500.0,
+        279000.0
+      ],
+      "ok": true,
+      "beta": 0.534,
+      "prediction": {
+        "expected_change_pct": 0.68,
+        "expected_price": 280889.19,
+        "confidence": "MEDIUM",
+        "method": "beta+sector+tech",
+        "components": {
+          "base_kospi_effect": 1.143,
+          "sector_adjustment": -0.328,
+          "tech_modifier": -12.0
+        },
+        "beta_used": 0.534,
+        "warning": null
+      },
+      "comment": "📌 [내일 예측] 📈 예상 변동 +0.68% (목표가 280,889, 신뢰도 보통)\n\n전일 대비 -1.24% 변동. 변동성(ATR) 4.5%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
     },
     {
       "symbol": "009540.KS",
@@ -2589,30 +2589,30 @@
       "ok": true,
       "beta": 0.462,
       "prediction": {
-        "expected_change_pct": 0.71,
-        "expected_price": 274423.25,
+        "expected_change_pct": 0.66,
+        "expected_price": 274298.99,
         "confidence": "MEDIUM",
         "method": "beta+sector+tech",
         "components": {
           "base_kospi_effect": 0.989,
-          "sector_adjustment": -0.283,
+          "sector_adjustment": -0.328,
           "tech_modifier": 0.0
         },
         "beta_used": 0.462,
         "warning": null
       },
-      "comment": "📌 [내일 예측] 📈 예상 변동 +0.71% (목표가 274,423, 신뢰도 보통)\n\n전일 대비 -0.37% 변동. 변동성(ATR) 4.6%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
+      "comment": "📌 [내일 예측] 📈 예상 변동 +0.66% (목표가 274,299, 신뢰도 보통)\n\n전일 대비 -0.37% 변동. 변동성(ATR) 4.6%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
     },
     {
       "symbol": "^DJI",
       "name": "다우존스",
       "cat": "USA",
       "sector": "index",
-      "price": 50106.46,
+      "price": 50106.5,
       "change": 0.65,
       "tech": {
         "rsi": 41.9,
-        "macd": 115.594,
+        "macd": 115.597,
         "bb": 54.5,
         "stoch_k": 67.2,
         "ma_trend": "강한 역배열",
@@ -2648,26 +2648,77 @@
         49574.6289,
         49799.8281,
         49781.2305,
-        50106.4609
+        50106.5
       ],
       "ok": true,
       "prediction": null,
       "comment": "전일 대비 +0.65% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
     },
     {
+      "symbol": "^N225",
+      "name": "닛케이 225",
+      "cat": "Asia",
+      "sector": "index",
+      "price": 60568.39,
+      "change": 0.62,
+      "tech": {
+        "rsi": 52.9,
+        "macd": 313.448,
+        "bb": 67.3,
+        "stoch_k": 77.6,
+        "ma_trend": "강한 역배열",
+        "atr_pct": 2.04
+      },
+      "sparkline": [
+        60819.3594,
+        61142.3516,
+        59662.0195,
+        58860.4297,
+        59024.2812,
+        59444.2109,
+        56436.6484,
+        58644.6289,
+        57011.6211,
+        57499.1602,
+        58711.1094,
+        60070.75,
+        60355.8516,
+        60632.7305,
+        61609.8984,
+        59944.7305,
+        59623.3594,
+        60012.3281,
+        59354.9883,
+        59814.0391,
+        57564.6094,
+        58683.5586,
+        58198.2109,
+        58033.1094,
+        59765.9609,
+        60482.3516,
+        61438.7617,
+        61013.6016,
+        60196.6289,
+        60568.3906
+      ],
+      "ok": true,
+      "prediction": null,
+      "comment": "전일 대비 +0.62% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
+    },
+    {
       "symbol": "055550.KS",
       "name": "신한지주",
       "cat": "Korea",
       "sector": "finance",
-      "price": 86300.0,
-      "change": 0.7,
+      "price": 86400.0,
+      "change": 0.82,
       "tech": {
-        "rsi": 48.3,
-        "macd": 117.44,
-        "bb": 52.0,
-        "stoch_k": 56.1,
+        "rsi": 48.5,
+        "macd": 123.821,
+        "bb": 52.7,
+        "stoch_k": 56.7,
         "ma_trend": "강한 역배열",
-        "atr_pct": 4.06
+        "atr_pct": 4.05
       },
       "sparkline": [
         89800.0,
@@ -2699,13 +2750,13 @@
         83600.0,
         83900.0,
         85700.0,
-        86300.0
+        86400.0
       ],
       "ok": true,
       "beta": 0.196,
       "prediction": {
         "expected_change_pct": 0.58,
-        "expected_price": 86799.71,
+        "expected_price": 86900.29,
         "confidence": "HIGH",
         "method": "beta+sector+tech",
         "components": {
@@ -2716,22 +2767,22 @@
         "beta_used": 0.196,
         "warning": null
       },
-      "comment": "📌 [내일 예측] 📈 예상 변동 +0.58% (목표가 86,800, 신뢰도 높음)\n\n전일 대비 +0.70% 변동. 변동성(ATR) 4.1%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
+      "comment": "📌 [내일 예측] 📈 예상 변동 +0.58% (목표가 86,900, 신뢰도 높음)\n\n전일 대비 +0.82% 변동. 변동성(ATR) 4.0%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
     },
     {
       "symbol": "086790.KS",
       "name": "하나금융지주",
       "cat": "Korea",
       "sector": "finance",
-      "price": 114150.0,
-      "change": 1.2,
+      "price": 114300.0,
+      "change": 1.33,
       "tech": {
-        "rsi": 35.6,
-        "macd": -337.542,
-        "bb": 41.1,
-        "stoch_k": 48.3,
+        "rsi": 35.9,
+        "macd": -327.969,
+        "bb": 41.6,
+        "stoch_k": 48.8,
         "ma_trend": "강한 역배열",
-        "atr_pct": 4.29
+        "atr_pct": 4.28
       },
       "sparkline": [
         124600.0,
@@ -2763,13 +2814,13 @@
         110800.0,
         111000.0,
         112800.0,
-        114150.0
+        114300.0
       ],
       "ok": true,
       "beta": 0.193,
       "prediction": {
         "expected_change_pct": 0.57,
-        "expected_price": 114803.65,
+        "expected_price": 114954.5,
         "confidence": "HIGH",
         "method": "beta+sector+tech",
         "components": {
@@ -2780,20 +2831,135 @@
         "beta_used": 0.193,
         "warning": null
       },
-      "comment": "📌 [내일 예측] 📈 예상 변동 +0.57% (목표가 114,804, 신뢰도 높음)\n\n전일 대비 +1.20% 변동. 추세 붕괴 + 하락 모멘텀 가중. 바닥 확인 우선. 📉"
+      "comment": "📌 [내일 예측] 📈 예상 변동 +0.57% (목표가 114,954, 신뢰도 높음)\n\n전일 대비 +1.33% 변동. 추세 붕괴 + 하락 모멘텀 가중. 바닥 확인 우선. 📉"
+    },
+    {
+      "symbol": "034020.KS",
+      "name": "두산에너빌리티",
+      "cat": "Korea",
+      "sector": "defense_nuclear",
+      "price": 54900.0,
+      "change": -1.79,
+      "tech": {
+        "rsi": 70.1,
+        "macd": 1091.299,
+        "bb": 93.9,
+        "stoch_k": 76.4,
+        "ma_trend": "강한 역배열",
+        "atr_pct": 4.86
+      },
+      "sparkline": [
+        46850.0,
+        44900.0,
+        42600.0,
+        43050.0,
+        43800.0,
+        40750.0,
+        39700.0,
+        42850.0,
+        40000.0,
+        40500.0,
+        43900.0,
+        46800.0,
+        48500.0,
+        48700.0,
+        54700.0,
+        49500.0,
+        49550.0,
+        49700.0,
+        49850.0,
+        49950.0,
+        47750.0,
+        48600.0,
+        47800.0,
+        48300.0,
+        48800.0,
+        50400.0,
+        51900.0,
+        51900.0,
+        55900.0,
+        54900.0
+      ],
+      "ok": true,
+      "beta": 1.076,
+      "prediction": {
+        "expected_change_pct": 0.53,
+        "expected_price": 55190.76,
+        "confidence": "HIGH",
+        "method": "beta+sector+tech",
+        "components": {
+          "base_kospi_effect": 2.303,
+          "sector_adjustment": -1.497,
+          "tech_modifier": -12.0
+        },
+        "beta_used": 1.076,
+        "warning": null
+      },
+      "comment": "📌 [내일 예측] 📈 예상 변동 +0.53% (목표가 55,191, 신뢰도 높음)\n\n전일 대비 -1.79% 변동. 변동성(ATR) 4.9%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
+    },
+    {
+      "symbol": "^BSESN",
+      "name": "인도 SENSEX",
+      "cat": "Asia",
+      "sector": "index",
+      "price": 82523.53,
+      "change": -0.53,
+      "tech": {
+        "rsi": 37.0,
+        "macd": -461.073,
+        "bb": 2.2,
+        "stoch_k": 12.0,
+        "ma_trend": "강한 정배열",
+        "atr_pct": 1.05
+      },
+      "sparkline": [
+        81911.0078,
+        81592.4531,
+        82104.7891,
+        82532.1875,
+        82031.8125,
+        83021.75,
+        83919.7109,
+        82435.9922,
+        83938.2812,
+        84328.5938,
+        83339.2578,
+        85021.0234,
+        84483.0781,
+        83630.6875,
+        83367.3672,
+        83796.9375,
+        84478.1328,
+        84406.9375,
+        84512.4531,
+        83839.7734,
+        84605.1875,
+        84602.5469,
+        84459.9062,
+        83537.3203,
+        83586.5469,
+        83654.3984,
+        83277.8203,
+        82831.5625,
+        82965.3281,
+        82523.5312
+      ],
+      "ok": true,
+      "prediction": null,
+      "comment": "전일 대비 -0.53% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
     },
     {
       "symbol": "^KS11",
       "name": "KOSPI 종합지수",
       "cat": "Korea",
       "sector": "index",
-      "price": 5252.15,
-      "change": 0.55,
+      "price": 5248.0,
+      "change": 0.47,
       "tech": {
-        "rsi": 50.4,
-        "macd": 27.731,
-        "bb": 57.8,
-        "stoch_k": 66.8,
+        "rsi": 50.3,
+        "macd": 27.466,
+        "bb": 57.1,
+        "stoch_k": 66.1,
         "ma_trend": "강한 역배열",
         "atr_pct": 3.22
       },
@@ -2827,126 +2993,11 @@
         5290.3398,
         5173.4102,
         5223.4399,
-        5252.1499
+        5248.0
       ],
       "ok": true,
       "prediction": null,
-      "comment": "전일 대비 +0.55% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
-    },
-    {
-      "symbol": "034020.KS",
-      "name": "두산에너빌리티",
-      "cat": "Korea",
-      "sector": "defense_nuclear",
-      "price": 55000.0,
-      "change": -1.61,
-      "tech": {
-        "rsi": 70.7,
-        "macd": 1097.68,
-        "bb": 94.6,
-        "stoch_k": 77.2,
-        "ma_trend": "강한 역배열",
-        "atr_pct": 4.85
-      },
-      "sparkline": [
-        46850.0,
-        44900.0,
-        42600.0,
-        43050.0,
-        43800.0,
-        40750.0,
-        39700.0,
-        42850.0,
-        40000.0,
-        40500.0,
-        43900.0,
-        46800.0,
-        48500.0,
-        48700.0,
-        54700.0,
-        49500.0,
-        49550.0,
-        49700.0,
-        49850.0,
-        49950.0,
-        47750.0,
-        48600.0,
-        47800.0,
-        48300.0,
-        48800.0,
-        50400.0,
-        51900.0,
-        51900.0,
-        55900.0,
-        55000.0
-      ],
-      "ok": true,
-      "beta": 1.076,
-      "prediction": {
-        "expected_change_pct": 0.54,
-        "expected_price": 55298.22,
-        "confidence": "HIGH",
-        "method": "beta+sector+tech",
-        "components": {
-          "base_kospi_effect": 2.303,
-          "sector_adjustment": -1.484,
-          "tech_modifier": -12.0
-        },
-        "beta_used": 1.076,
-        "warning": null
-      },
-      "comment": "📌 [내일 예측] 📈 예상 변동 +0.54% (목표가 55,298, 신뢰도 높음)\n\n전일 대비 -1.61% 변동. 변동성(ATR) 4.8%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
-    },
-    {
-      "symbol": "^N225",
-      "name": "닛케이 225",
-      "cat": "Asia",
-      "sector": "index",
-      "price": 60517.11,
-      "change": 0.53,
-      "tech": {
-        "rsi": 52.6,
-        "macd": 310.176,
-        "bb": 66.2,
-        "stoch_k": 76.6,
-        "ma_trend": "강한 역배열",
-        "atr_pct": 2.05
-      },
-      "sparkline": [
-        60819.3594,
-        61142.3516,
-        59662.0195,
-        58860.4297,
-        59024.2812,
-        59444.2109,
-        56436.6484,
-        58644.6289,
-        57011.6211,
-        57499.1602,
-        58711.1094,
-        60070.75,
-        60355.8516,
-        60632.7305,
-        61609.8984,
-        59944.7305,
-        59623.3594,
-        60012.3281,
-        59354.9883,
-        59814.0391,
-        57564.6094,
-        58683.5586,
-        58198.2109,
-        58033.1094,
-        59765.9609,
-        60482.3516,
-        61438.7617,
-        61013.6016,
-        60196.6289,
-        60517.1094
-      ],
-      "ok": true,
-      "prediction": null,
-      "comment": "전일 대비 +0.53% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
+      "comment": "전일 대비 +0.47% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
     },
     {
       "symbol": "TSLA",
@@ -2998,6 +3049,57 @@
       "ok": true,
       "prediction": null,
       "comment": "전일 대비 +0.47% 변동. 이동평균선 정배열과 MACD 상승 결합 → 강력한 주도주 흐름. 🚀"
+    },
+    {
+      "symbol": "^HSI",
+      "name": "항셍 지수",
+      "cat": "Asia",
+      "sector": "index",
+      "price": 22697.41,
+      "change": 0.46,
+      "tech": {
+        "rsi": 60.6,
+        "macd": 92.506,
+        "bb": 76.4,
+        "stoch_k": 85.9,
+        "ma_trend": "강한 역배열",
+        "atr_pct": 1.36
+      },
+      "sparkline": [
+        23637.5996,
+        23753.8398,
+        23508.1699,
+        23294.75,
+        22841.6191,
+        22410.8008,
+        22383.7402,
+        22219.6504,
+        21966.0098,
+        22226.8809,
+        22694.7695,
+        22902.4297,
+        22800.8906,
+        22663.3496,
+        22536.6191,
+        22272.5195,
+        22351.8594,
+        22552.7793,
+        22443.2891,
+        22424.4297,
+        22227.4102,
+        22332.3691,
+        22126.3594,
+        21956.8105,
+        21872.6699,
+        22006.6406,
+        22214.8008,
+        22230.6797,
+        22593.4902,
+        22697.4102
+      ],
+      "ok": true,
+      "prediction": null,
+      "comment": "전일 대비 +0.46% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
     },
     {
       "symbol": "^RUT",
@@ -3208,15 +3310,15 @@
       "name": "한화에어로스페이스",
       "cat": "Korea",
       "sector": "defense_nuclear",
-      "price": 745000.0,
-      "change": 0.4,
+      "price": 735000.0,
+      "change": -0.94,
       "tech": {
-        "rsi": 55.0,
-        "macd": 9333.915,
-        "bb": 83.8,
-        "stoch_k": 86.0,
+        "rsi": 52.9,
+        "macd": 8695.738,
+        "bb": 77.5,
+        "stoch_k": 79.0,
         "ma_trend": "강한 역배열",
-        "atr_pct": 5.03
+        "atr_pct": 5.1
       },
       "sparkline": [
         641000.0,
@@ -3248,192 +3350,39 @@
         699000.0,
         726000.0,
         742000.0,
-        745000.0
+        735000.0
       ],
       "ok": true,
-      "beta": 0.59,
+      "beta": 0.589,
       "prediction": {
-        "expected_change_pct": -0.22,
-        "expected_price": 743349.82,
+        "expected_change_pct": -0.24,
+        "expected_price": 733263.64,
         "confidence": "MEDIUM",
         "method": "beta+sector+tech",
         "components": {
-          "base_kospi_effect": 1.263,
-          "sector_adjustment": -1.484,
+          "base_kospi_effect": 1.26,
+          "sector_adjustment": -1.497,
           "tech_modifier": 0.0
         },
-        "beta_used": 0.59,
+        "beta_used": 0.589,
         "warning": null
       },
-      "comment": "📌 [내일 예측] ➖ 예상 변동 -0.22% (목표가 743,350, 신뢰도 보통)\n\n전일 대비 +0.40% 변동. 변동성(ATR) 5.0%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
-    },
-    {
-      "symbol": "^HSI",
-      "name": "항셍 지수",
-      "cat": "Asia",
-      "sector": "index",
-      "price": 22629.71,
-      "change": 0.16,
-      "tech": {
-        "rsi": 59.3,
-        "macd": 88.186,
-        "bb": 71.0,
-        "stoch_k": 80.0,
-        "ma_trend": "강한 역배열",
-        "atr_pct": 1.35
-      },
-      "sparkline": [
-        23637.5996,
-        23753.8398,
-        23508.1699,
-        23294.75,
-        22841.6191,
-        22410.8008,
-        22383.7402,
-        22219.6504,
-        21966.0098,
-        22226.8809,
-        22694.7695,
-        22902.4297,
-        22800.8906,
-        22663.3496,
-        22536.6191,
-        22272.5195,
-        22351.8594,
-        22552.7793,
-        22443.2891,
-        22424.4297,
-        22227.4102,
-        22332.3691,
-        22126.3594,
-        21956.8105,
-        21872.6699,
-        22006.6406,
-        22214.8008,
-        22230.6797,
-        22593.4902,
-        22629.7109
-      ],
-      "ok": true,
-      "prediction": null,
-      "comment": "전일 대비 +0.16% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
-    },
-    {
-      "symbol": "^BSESN",
-      "name": "인도 SENSEX",
-      "cat": "Asia",
-      "sector": "index",
-      "price": 82965.33,
-      "change": 0.16,
-      "tech": {
-        "rsi": 45.9,
-        "macd": -444.766,
-        "bb": 11.1,
-        "stoch_k": 26.4,
-        "ma_trend": "강한 정배열",
-        "atr_pct": 1.11
-      },
-      "sparkline": [
-        81879.3984,
-        81911.0078,
-        81592.4531,
-        82104.7891,
-        82532.1875,
-        82031.8125,
-        83021.75,
-        83919.7109,
-        82435.9922,
-        83938.2812,
-        84328.5938,
-        83339.2578,
-        85021.0234,
-        84483.0781,
-        83630.6875,
-        83367.3672,
-        83796.9375,
-        84478.1328,
-        84406.9375,
-        84512.4531,
-        83839.7734,
-        84605.1875,
-        84602.5469,
-        84459.9062,
-        83537.3203,
-        83586.5469,
-        83654.3984,
-        83277.8203,
-        82831.5625,
-        82965.3281
-      ],
-      "ok": true,
-      "prediction": null,
-      "comment": "전일 대비 +0.16% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
-    },
-    {
-      "symbol": "KRW=X",
-      "name": "원/달러 환율",
-      "cat": "Macro_Predict",
-      "sector": "general",
-      "price": 1334.48,
-      "change": -0.14,
-      "tech": {
-        "rsi": 60.4,
-        "macd": 1.622,
-        "bb": 62.3,
-        "stoch_k": 51.0,
-        "ma_trend": "역배열 약세",
-        "atr_pct": 1.09
-      },
-      "sparkline": [
-        1333.78,
-        1333.25,
-        1335.67,
-        1333.01,
-        1330.4,
-        1334.79,
-        1344.3101,
-        1341.02,
-        1342.65,
-        1342.97,
-        1343.53,
-        1331.47,
-        1323.98,
-        1327.48,
-        1325.58,
-        1316.39,
-        1315.91,
-        1311.71,
-        1317.26,
-        1317.1,
-        1325.91,
-        1323.3199,
-        1323.24,
-        1340.89,
-        1353.2,
-        1338.8,
-        1342.4,
-        1331.51,
-        1336.33,
-        1334.48
-      ],
-      "ok": true,
-      "prediction": null,
-      "comment": "⚖️ 원/달러 환율은(는) -0.14% 변동으로 횡보 중입니다."
+      "comment": "📌 [내일 예측] ➖ 예상 변동 -0.24% (목표가 733,264, 신뢰도 보통)\n\n전일 대비 -0.94% 변동. 변동성(ATR) 5.1%로 매우 높음. 단기 트레이딩 리스크 큼. ⚡"
     },
     {
       "symbol": "000001.SS",
       "name": "상하이 종합",
       "cat": "Asia",
       "sector": "index",
-      "price": 3579.7,
-      "change": 0.03,
+      "price": 3574.93,
+      "change": -0.1,
       "tech": {
-        "rsi": 39.0,
-        "macd": -2.563,
-        "bb": 5.3,
-        "stoch_k": 10.4,
+        "rsi": 37.9,
+        "macd": -2.867,
+        "bb": 1.9,
+        "stoch_k": 6.2,
         "ma_trend": "역배열 약세",
-        "atr_pct": 0.97
+        "atr_pct": 0.98
       },
       "sparkline": [
         3634.353,
@@ -3465,11 +3414,62 @@
         3624.261,
         3603.0569,
         3578.627,
-        3579.6975
+        3574.9297
       ],
       "ok": true,
       "prediction": null,
-      "comment": "전일 대비 +0.03% 변동. 추세 붕괴 + 하락 모멘텀 가중. 바닥 확인 우선. 📉"
+      "comment": "전일 대비 -0.10% 변동. 추세 붕괴 + 하락 모멘텀 가중. 바닥 확인 우선. 📉"
+    },
+    {
+      "symbol": "KRW=X",
+      "name": "원/달러 환율",
+      "cat": "Macro_Predict",
+      "sector": "general",
+      "price": 1335.48,
+      "change": -0.06,
+      "tech": {
+        "rsi": 61.0,
+        "macd": 1.686,
+        "bb": 64.4,
+        "stoch_k": 53.0,
+        "ma_trend": "역배열 약세",
+        "atr_pct": 1.1
+      },
+      "sparkline": [
+        1333.78,
+        1333.25,
+        1335.67,
+        1333.01,
+        1330.4,
+        1334.79,
+        1344.3101,
+        1341.02,
+        1342.65,
+        1342.97,
+        1343.53,
+        1331.47,
+        1323.98,
+        1327.48,
+        1325.58,
+        1316.39,
+        1315.91,
+        1311.71,
+        1317.26,
+        1317.1,
+        1325.91,
+        1323.3199,
+        1323.24,
+        1340.89,
+        1353.2,
+        1338.8,
+        1342.4,
+        1331.51,
+        1336.33,
+        1335.48
+      ],
+      "ok": true,
+      "prediction": null,
+      "comment": "⚖️ 원/달러 환율은(는) -0.06% 변동으로 횡보 중입니다."
     }
   ]
 }
