@@ -1,7 +1,7 @@
 {
   "version": "V8.STOCK_PREDICT",
-  "kst": "2027-01-01 14:15:13",
-  "ts": 1798780513,
+  "kst": "2027-01-01 22:44:53",
+  "ts": 1798811093,
   "market_temp": 39,
   "prediction": {
     "score": 21,
@@ -491,7 +491,7 @@
       "^TOPX"
     ],
     "predicted_stocks": 25,
-    "history_count": 4
+    "history_count": 5
   },
   "data": [
     {
@@ -3310,15 +3310,15 @@
       "name": "인도 SENSEX",
       "cat": "Asia",
       "sector": "index",
-      "price": 82239.45,
-      "change": -0.01,
+      "price": 82228.83,
+      "change": -0.02,
       "tech": {
         "rsi": 26.1,
-        "macd": -386.023,
-        "bb": 21.1,
-        "stoch_k": 22.0,
+        "macd": -386.701,
+        "bb": 20.9,
+        "stoch_k": 21.7,
         "ma_trend": "강한 정배열",
-        "atr_pct": 1.06
+        "atr_pct": 1.07
       },
       "sparkline": [
         83021.75,
@@ -3350,11 +3350,11 @@
         82181.9766,
         81546.4219,
         82249.1875,
-        82239.4531
+        82228.8281
       ],
       "ok": true,
       "prediction": null,
-      "comment": "전일 대비 -0.01% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
+      "comment": "전일 대비 -0.02% 변동. 상승/하락 모멘텀 균형. 시장 온도 추종 전략 유리. 🧩"
     },
     {
       "symbol": "^SSMI",
